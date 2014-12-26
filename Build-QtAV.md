@@ -1,5 +1,11 @@
 ## 0. Prerequisites
 
+Get QtAV source code
+
+    git clone https://github.com/wang-bin/QtAV.git
+    git submodule update --init
+
+
 FFmpeg (>=1.0) or Libav (>=9.0) is always required. The latest FFmpeg release is recommended (that's what i use). If you use libav, you vaapi can not work in C++ apps and libavfilter does not work.
 
 You can download precompiled FFmpeg from [QtAV sourceforge page](https://sourceforge.net/projects/qtav/files/depends/FFmpeg), or if you are using Windows you can also download FFmpeg development files from [Zeranoe](http://ffmpeg.zeranoe.com/builds).
@@ -35,7 +41,7 @@ You **MUST** let your compiler know where FFmpeg headers and libraries are. Othe
 
 Choose one of the following methods.
 
-#### Put FFmpeg headers and libs into Qt directories
+#### (Recommended) Put FFmpeg headers and libs into Qt directories
 
 This is the simplest and best way to let compilers find ffmpeg and other depend libraries. Qt header dir and library dir is always be searched. This should work for all platforms, including android, iOS and meego.
 
@@ -121,7 +127,6 @@ I have got VC compiler and win sdk from latest VS2012 Update1. You can download 
 The environment is small but has the almost complete functionality for developing C++. At least it can build Qt.
 
 
-
 ## Build Debian Packages
 
 run
@@ -129,4 +134,3 @@ run
     debuild -us -uc
 
 in QtAV source tree
-
