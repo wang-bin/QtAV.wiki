@@ -1,4 +1,4 @@
-# [QtAV](http://wang-bin.github.io/QtAV)  [![Build Status](https://travis-ci.org/wang-bin/QtAV.svg)](https://travis-ci.org/wang-bin/QtAV)
+# [QtAV](http://www.qtav.org)  [![Build Status](https://travis-ci.org/wang-bin/QtAV.svg)](https://travis-ci.org/wang-bin/QtAV)
 
 QtAV is a multimedia playback library based on Qt and FFmpeg. It can help you to write a player
 with less effort than ever before.
@@ -141,16 +141,13 @@ will use dxva if dxva can decode, otherwise ffmpeg will be used.
 - S: stop
 - A: switch aspect ratio
 - R: rotate 90- M: mute on/off
+- M: mute on/off
 - Up / Down: volume + / -
 - Ctrl+Up/Down: speed + / -
 - -> / <-: seek forward / backward
 - Crtl+Wheel: zoom in/out
 - Drag and drop a media file to player
 
-
-# TODO
-
-Read https://github.com/wang-bin/QtAV/wiki/TODO for detail.
 
 Screenshots
 ----------
@@ -159,15 +156,9 @@ Use QtAV in QML with OpenGL shaders(example is from qtmultimedia. But qtmultimed
 
 ![Alt text](https://sourceforge.net/p/qtav/screenshot/QtAV-QML-Shader.jpg "QtAV QML Shaders")
 
-QtAV on Mac OS X
-
 ![Alt text](http://www.qtav.org/screenshots/player-OSX.jpg "player on OSX")
 
-QMLPlayer on ubuntu
-
 ![QMLPlayer](http://www.qtav.org/screenshots/QMLPlayer-preview-ubuntu.jpg "QMLPlayer")
-
-Video Wall
 
 ![Alt text](http://www.qtav.org/screenshots/videowall.png "video wall")
 
@@ -180,7 +171,6 @@ Video Wall
 [![Support via Gittip](https://rawgithub.com/twolfson/gittip-badge/0.1.0/dist/gittip.png)](https://www.gittip.com/wang-bin)
 [Gittip ![Gittip](https://www.gittip.com/assets/10.1.51/logo.png)](https://www.gittip.com/wang-bin)
 ![AliPay](http://www.qtav.org/images/apbihytg7x2iyb8g0f-50x50.png "支付宝")
-
 - - -
 
 
