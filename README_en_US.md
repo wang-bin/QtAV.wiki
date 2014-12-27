@@ -21,7 +21,6 @@ QtAV can meet your most demands
 - OSD and custom filters
 - Filters in libavfilter, for example stero3d, blur
 - Subtitle supports ass, srt etc. Dynamic change FFmpeg and libass engine
-- Transform video using GraphicsItemRenderer. (rotate, shear, etc)
 - Playing frame by frame (currently support forward playing)
 - Playback speed control. At any speed.
 - Variant streams: locale file, http, rtsp, etc.
