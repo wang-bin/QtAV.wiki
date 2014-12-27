@@ -140,7 +140,7 @@ will use dxva if dxva can decode, otherwise ffmpeg will be used.
 - Q/ESC: quit
 - S: stop
 - A: switch aspect ratio
-- R: rotate 90- M: mute on/off
+- R: rotate 90
 - M: mute on/off
 - Up / Down: volume + / -
 - Ctrl+Up/Down: speed + / -
