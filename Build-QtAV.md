@@ -134,3 +134,19 @@ run
     debuild -us -uc
 
 in QtAV source tree
+
+## Link to Static FFmpeg and OpenAL
+
+QtAV >=1.4.2 supports linking to static ffmpeg and openal libs. It's disabled by default. To enable it, add
+
+    CONFIG += static_ffmpeg static_openal
+
+in $QtAV/.qmake.conf for Qt5 or $QtAV_BUILD_DIR/.qmake.cache
+
+## Ubuntu 12.04 Support
+
+If QtAV, FFmpeg and OpenAL are built on newer OS, some symbols will not be found on 12.04. For example, clock_gettime is in both librt and glibc2.17, we must force the linker link against librt because 12.04 glibc does not have that symbol. add
+
+    CONFIG += glibc_compat
+
+to .qmake.conf or .qmake.cache
