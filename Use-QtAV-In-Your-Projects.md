@@ -16,7 +16,7 @@ In your C++ files, add
 
 In addition, you must copy ffmpeg and portaudio/openal libraries to Qt dir manually. Otherwise your application may not able to run in QtCreator. On windows, put the the dlls in QtDir/bin. On linux, put in QtDir/lib
 
-Since QtAV 1.5, avwidgets module is added. If you want to use QWidget based renderers, for example `OpenGLWidgetRenderer`, add
+Since QtAV 1.5 QWidget based renderers are moved to a new module QtAVWidgets. If you want to use QWidget based renderers, for example `OpenGLWidgetRenderer`, in project file add
 
     QT += avwidgets
 
