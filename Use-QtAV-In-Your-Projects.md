@@ -10,9 +10,23 @@ For Qt5, use the following works too
 
     QT += av
 
+In your C++ files, add
+
+    #include <QtAV/QtAV.h>
+
 In addition, you must copy ffmpeg and portaudio/openal libraries to Qt dir manually. Otherwise your application may not able to run in QtCreator. On windows, put the the dlls in QtDir/bin. On linux, put in QtDir/lib
 
+Since QtAV 1.5, avwidgets module is added. If you want to use QWidget based renderers, for example `OpenGLWidgetRenderer`, add
 
+    QT += avwidgets
+
+In your C++ files, add 
+
+    #include <QtAV>
+    #include <QtAVWidgets>
+
+Make sure `QtAV::Widgets::registerRenderers()` is called before creating a renderer.
+ 
 # For QtAV < 1.3.4
 
 It's easy to include QtAV in your project. Because it's pro file are well designed. For more information about the pro file i use, see my another project: https://github.com/wang-bin/LibProjWizard4QtCreator
