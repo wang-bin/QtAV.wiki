@@ -6,6 +6,20 @@ QtAV 1.3.4 之后可以很方便地使之作为一个Qt模块，就像其他Qt�
 
     QT += av
 
+在 C++ 文件中，加入
+
+    #include <QtAV/QtAV.h>
+
+自 QtAV 1.5 基于 QWidget 的渲染器被移到了新模块 QtAVWidgets, 若需要使用这些渲染器比如 OpenGLWidgetRenderer，在工程文件加入
+
+    QT += avwidgets
+
+C++ 代码中加入
+
+    #include <QtAV>
+    #include <QtAVWidgets>
+
+请确保在使用渲染器前调用`QtAV::Widgets::registerRenderers()`
 
 ## QtAV < 1.3.4 
 
