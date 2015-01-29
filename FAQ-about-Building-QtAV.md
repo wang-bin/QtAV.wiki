@@ -1,1 +1,0 @@
-http://stackoverflow.com/questions/15596566/running-a-project-in-qt-creator-in-windows/15680148#15680148
