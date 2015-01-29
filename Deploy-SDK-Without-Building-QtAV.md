@@ -5,11 +5,7 @@ OSX
 
 - Download latest player dmg package from sourceforge release or nightly(https://sourceforge.net/projects/qtav/files/nightly)
 - Install player to `/Applications`
-- Goto QtAV/tools, run
-
-    ./sdk_osx.sh /Applications/player.app/Contents/Frameworks/QtAV*  ~/Qt5.4.0/5.4/clang_64/lib
-
-(assume your Qt is installed in ~/Qt5.4.0)
+- Goto QtAV/tools, run `./sdk_osx.sh /Applications/player.app/Contents/Frameworks/QtAV*  ~/Qt5.4.0/5.4/clang_64/lib` to install QtAV libraries to Qt library dir(here assume your Qt is installed in ~/Qt5.4.0)
 
 Done!
 
