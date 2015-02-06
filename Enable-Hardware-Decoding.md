@@ -26,3 +26,20 @@ Install latest nvidia driver.
 ### Build
 
 ### Code
+
+CUDA:
+
+    QVaraiantHash cuda_opt;
+    cuda_opt["surfaces"] = 0; //key is property name, case sensitive
+    QVariantHash opt;
+    opt["CUDA"] = cuda_opt; //key is decoder name, case sensitive
+    player.setOptionsForVideoCodec(opt);
+
+
+VA-API:
+
+    QVaraiantHash va_opt;
+    cuda_opt["display"] = "GLX"; //"GLX", "X11", "DRM"
+    QVariantHash opt;
+    opt["VAAPI"] = va_opt; //key is decoder name, case sensitive
+    player.setOptionsForVideoCodec(opt);
