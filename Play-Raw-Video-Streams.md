@@ -10,7 +10,7 @@ To play the yuv stream with ffplay
 
 To play the yuv stream in QtAV player, you have to set some options for libavformat like ffplay does.
 
-Open Setup dialog->Open AVFormat tab->Fill *Extra* with `video_size=1280x720 pixel_format=yuv420p framerate=25`->Play test.yuv
+Open Setup dialog->Open AVFormat tab->Fill *Extra* with `format_whitelist=rawvideo video_size=1280x720 pixel_format=yuv420p framerate=25`->Play test.yuv
 
 You can also setup in C++ code
 
