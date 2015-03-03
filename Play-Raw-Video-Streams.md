@@ -22,3 +22,4 @@ You can also setup in C++ code
     player->setFile("test.yuv");
     player->play();
 
+Unlike ffplay, QtAV currently detect the format "rawvideo" by file extension, for example, "yuv", "rgb"
