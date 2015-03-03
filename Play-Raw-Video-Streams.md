@@ -15,6 +15,7 @@ Open Setup dialog->Open AVFormat tab->Fill *Extra* with `video_size=1280x720 pix
 You can also setup in C++ code
 
     QVariantHash fmt_opt;
+    fmt_opt["format_whitelist"] = "rawvideo"; // since QtAV 1.6 (or since commit e828f9c4)
     fmt_opt["video_size"] = "1280x720";
     fmt_opt["pixel_format"] = "yuv420p";
     fmt_opt["framerate"] = 25;
@@ -22,4 +23,3 @@ You can also setup in C++ code
     player->setFile("test.yuv");
     player->play();
 
-Unlike ffplay, QtAV currently detect the format "rawvideo" by file extension, for example, "yuv", "rgb"
