@@ -1,3 +1,5 @@
+### Raw YUV Streams
+
 libavformat supports raw video streams that only contains video frame data without any other information.
 
 To get a raw yuv stream for testing, you can run
@@ -23,3 +25,11 @@ You can also setup in C++ code
     player->setFile("test.yuv");
     player->play();
 
+
+### Raw H.264 Streams
+
+If a raw h264 stream does not have timestamp information, you must force a frame rate to the player.
+
+    player->setFrameRate(fps);
+
+It's different from raw yuv streams because we can compute the frame number by size for a raw yuv stream.
