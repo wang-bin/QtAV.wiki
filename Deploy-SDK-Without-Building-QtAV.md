@@ -1,5 +1,7 @@
 Since 1.5.0. OSX is supported now.
-Since 1.6.0, deploying QtAV SDK without source code and build is supported by prebuilt release packages. Assume you are using 1.6.0 packages.
+Since 1.6.0, deploying QtAV SDK without source code and build is supported by prebuilt release packages. 
+
+**Assume you are using 1.6.0 packages.**
 
 OSX
 ===
