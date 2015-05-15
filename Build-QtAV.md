@@ -43,9 +43,9 @@ Choose one of the following methods.
 
 #### (Recommended) Put FFmpeg headers and libs into Qt directories
 
-This is the simplest and best way to let compilers find ffmpeg and other depend libraries. Qt header dir and library dir is always be searched. This should work for all platforms, including android, iOS and meego.
+This is the simplest and best way to let compilers find ffmpeg and other depend libraries(e.g. OpenAL). Qt header dir and library dir is always be searched. This should work for all platforms, including android, iOS and meego.
 
-#### Use Environment Vars
+#### (NOT Recommended)Use Environment Vars
 
 On Windows, VC compiler will search headers in `%INCLUDE%` and search libraries in `%LIB%`, so you can set the environment like below if your compile in command line:
 
