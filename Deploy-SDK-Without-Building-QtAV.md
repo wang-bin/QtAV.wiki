@@ -1,18 +1,28 @@
 Since 1.5.0. OSX is supported now.
+Since 1.6.0, deploying QtAV SDK without source code and build is supported by prebuilt release packages. Assume you are using 1.6.0 packages.
 
 OSX
 ===
 
-- Download latest player dmg package from sourceforge release or nightly(https://sourceforge.net/projects/qtav/files/nightly)
+- Download player dmg package from sourceforge release or nightly(https://sourceforge.net/projects/qtav/files/nightly)
 - Install player to `/Applications`
-- Goto QtAV/tools, run `./sdk_osx.sh /Applications/player.app/Contents/Frameworks/QtAV*  ~/Qt5.4.0/5.4/clang_64/lib` to install QtAV libraries to Qt library dir(here assume your Qt is installed in ~/Qt5.4.0)
+- run `/Applications/player.app/sdk_osx.sh ~/Qt5.4.0/5.4/clang_64/lib` to install QtAV libraries to Qt library dir(here assume your Qt is installed in ~/Qt5.4.0) or just run `/Applications/player.app/sdk_osx.sh` and follow the guide
 
-Done!
+If you want to use QML module, you have to use QMLPlayer.dmg. But it does not contains QtAVWidgets module. It will be fixed later.
+
+Linx and Windows
+================
+
+- Download 1.6.0 installer and install
+- Goto install dir and run `sdk_deploy.sh`(linux) or `sdk_deploy.bat`(windows) and follow the guide
+
 
 Test Your 1st Program
 =====================
 
-You can test source code from QtAV examples. For example, simpleplayer.
+simpleplayer example is included in linux and windows installer. Open `QTAV_INSTALL_DIR/src/simpleplayer/simpleplayer.pro` in QtCreator and enjoy.
+
+simpleplayer example is not included in OSX packages now. You can test source code from QtAV examples. For example, simpleplayer.
 
 Change content of QtAV/examples/simpleplayer/simpleplayer.pro to
 
@@ -29,6 +39,5 @@ Then open simpleplayer.pro in QtCreator. Choose a right Qt Kit with QtAV install
 TODO
 ====
 
-- Deploy without source code. Only use release package.
 - Debug binaries
 - More platforms
