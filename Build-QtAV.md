@@ -8,15 +8,15 @@ Get QtAV source code
 
 FFmpeg (>=1.0) or Libav (>=9.0) is always required. The latest FFmpeg release is recommended (that's what i use).
 
-You can download precompiled FFmpeg from [QtAV sourceforge page](https://sourceforge.net/projects/qtav/files/depends/FFmpeg), or if you are using Windows you can also download FFmpeg development files from [Zeranoe](http://ffmpeg.zeranoe.com/builds).
+You can download latest precompiled FFmpeg from [QtAV sourceforge page](https://sourceforge.net/projects/qtav/files/depends), or if you are using Windows you can also download FFmpeg development files from [Zeranoe](http://ffmpeg.zeranoe.com/builds).
 
-Another option is to build FFmpeg yourself. See [FFmpeg compilation guides](http://trac.ffmpeg.org/wiki/CompilationGuide) for some pointers.
+Another option is to build FFmpeg yourself use `QtAV/scripts/build_ffmpeg.sh`
 
 Other requirements are:
 
 #### Windows
 
-PortAudio or OpenAL.
+OpenAL
 
 #### OS X, iOS
 
@@ -28,9 +28,9 @@ OpenAL with OpenSL backend. Currently OpenSL code doesn't work correctly, but Op
 
 #### Ubuntu
 
-OpenAL. To enable all supported features, you must install libass, XVideo and VA-API dev packages.
+OpenAL(recommended) or PulseAudio. To enable all supported features, you must install libass, XVideo and VA-API dev packages.
 
-    sudo apt-get install libopenal-dev libva-dev libxv-dev libass-dev
+    sudo apt-get install libopenal-dev libpulse-dev libva-dev libxv-dev libass-dev
 
 You may have to install VA-API drivers to make VA-API available at runtime. See https://github.com/wang-bin/QtAV/wiki/Enable-Hardware-Decoding
 
