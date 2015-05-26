@@ -99,7 +99,7 @@ use make, jom, nmake or QtCreator to build it.
 
 You MUST setup the environment before qmake as mention at the beginning.
 
-#### Build in Visual Studio
+#### Build in Visual Studio/MSBuild
 
 I don't put any vs project file in QtAV, because it's easy to create by qmake.  
 
@@ -107,7 +107,7 @@ Open cmd
 
     qmake -r -tp vc QtAV.pro
 
-Then sln and vcxproj(vcproj) files will be created. Open QtAV.sln in your Visual Studio, Compile it. 
+Then sln and vcxproj(vcproj) files will be created. Run `msbuild` to build the projects. You can also open QtAV.sln in your Visual Studio to Compile it. 
 
 Another solution is using Qt vs plugin. It will help you to load qmake projects(not tested).
 
