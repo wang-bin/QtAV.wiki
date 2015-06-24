@@ -24,7 +24,7 @@ None. System's OpenAL is used
 
 #### Android
 
-OpenAL with OpenSL backend. Currently OpenSL code doesn't work correctly, but OpenAL works fine.
+None
 
 #### Ubuntu
 
