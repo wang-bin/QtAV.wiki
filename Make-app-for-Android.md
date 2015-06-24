@@ -1,4 +1,4 @@
-## FFmpeg and OpenAL
+## FFmpeg
 
 Get prebuilt packages from https://sourceforge.net/projects/qtav/files/depends
 
