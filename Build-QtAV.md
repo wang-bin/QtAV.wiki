@@ -47,14 +47,12 @@ This is the simplest and best way to let compilers find ffmpeg and other depend 
 
 #### (NOT Recommended)Use Environment Vars
 
-On Windows, VC compiler will search headers in `%INCLUDE%` and search libraries in `%LIB%`, so you can set the environment like below if your compile in command line:
+VC
 
     set INCLUDE=ffmpeg_path\include;openal_path\include;%INCLUDE%
     set LIB=ffmpeg_path\lib;openal_path\lib;%LIB%
 
-GCC will search headers in environment variables `$CPATH` and libraries in `$LIBRARY_PATH`. So you can set those vars to include your FFmpeg and OpenAL dir.
-
-gcc in unix shell environment(including mingw with sh.exe):
+GCC in unix shell environment(including mingw with sh.exe):
 
     export CPATH=ffmpeg_path/include:openal_path/include:$CPATH
     export LIBRARY_PATH=ffmpeg_path/lib:openal_path/lib:$LIBRARY_PATH
@@ -64,7 +62,7 @@ GCC on windows cmd.exe environment without UNIX Shell:
     set CPATH=ffmpeg_path\include;openal_path\include;%CPATH%
     set LIBRARY_PATH=ffmpeg_path\lib;openal_path\lib;%LIBRARY_PATH%
 
-If you are building in QtCreator, goto QtCreator's 'Projects' page and add or append those environment.
+If you are building in QtCreator, goto QtCreator's 'Projects' page and add/append the environment/values.
 
 ![QtCreator Settings](http://wang-bin.github.io/qtav.org/images/qtc-set.jpg "QtCreator Settings")
 
@@ -99,7 +97,11 @@ use make, jom, nmake or QtCreator to build it.
 
 You MUST setup the environment before qmake as mention at the beginning.
 
-#### Build in Visual Studio/MSBuild
+#### nmake or jom
+
+Run `qmake` then `nmake` or `jom`
+
+#### Visual Studio/MSBuild
 
 I don't put any vs project file in QtAV, because it's easy to create by qmake.  
 
@@ -107,20 +109,15 @@ Open cmd
 
     qmake -r -tp vc QtAV.pro
 
-Then sln and vcxproj(vcproj) files will be created. Run `msbuild` to build the projects. You can also open QtAV.sln in your Visual Studio to Compile it. 
+Then sln and vcxproj(vcproj) files will be created. Run `msbuild /m` to build the projects. You can also open QtAV.sln in your Visual Studio to Compile it. 
 
 Another solution is using Qt vs plugin. It will help you to load qmake projects(not tested).
 
-#### Build In QtCreator With MSVC
+NOTE: you may have to put ffmpeg/openal development files in Qt include and lib dir!
+
+#### QtCreator With MSVC
 
 QtCreator will detect VC compiler if it is installed. So it's easy to build in QtCreator
-
-
-#### Build in Command Line VC
-
-I have got VC compiler and win sdk from latest VS2012 Update1. You can download it from http://qtbuild.googlecode.com/files/vs2012-x86.7z
-
-The environment is small but has the almost complete functionality for developing C++. At least it can build Qt.
 
 
 ## Build Debian Packages
