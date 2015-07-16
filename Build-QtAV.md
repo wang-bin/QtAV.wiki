@@ -16,7 +16,7 @@ Other requirements are:
 
 #### Windows
 
-OpenAL
+OpenAL(Optional). Since 1.8.0 (or latest code), OpenAL is not required any more. XAudio2 is used instead. XAudio2 supports most windows, from XP to windows 10, WinRT and windows phone. Windows 8 and later natively supports XAudio2. For Windows 7 and older, you have to install DirectX.
 
 #### OS X, iOS
 
