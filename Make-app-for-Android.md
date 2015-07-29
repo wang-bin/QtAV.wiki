@@ -38,6 +38,12 @@ Run `sdk_install.sh` in build dir. This will copy QtAV libraries to Qt dir to ma
 
 ## Now try create an application:
 
+### Widget App
+
+The renderer ids you can use are `VideoRendererId_OpenGLWindow, VideoRendererId_OpenGLWidget, VideoRendererId_Widget, VideoRendererId_GraphicsItem`. You can not use `GLWidgetRenderer2` because the widget will be covered by other widgets.
+
+### QML App 
+
 qtcreator -> new project -> App -> App Qt Quick
 Choose, for example Qt Quick 2.2
 Check Android kit in the checkbox.
