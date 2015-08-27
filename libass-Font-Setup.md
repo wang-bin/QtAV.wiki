@@ -1,3 +1,5 @@
+libass should work for desktop and mobile devices now with the correct font setup.
+
 ### Dirs
 
 AppDir: executable dir
@@ -15,9 +17,17 @@ FontsDir: `QStandardPaths::standardLocations(QStandardPaths::FontsLocation).firs
  * has default.ttf: use it as default font
 - FontsDir (no fonts in AppFontsDir and no default.ttf in qrc)
 
-### Force the Default Font And Disable FontConfig
+### Disable FontConfig
 
-Disabling FontConfig will skip font cache generating and speed up the font load. The effect is notable on  windows and android(no other device tested, but should be the same).
+If there is a default font set, it's able to use the font and disable FontConfig. Disabling FontConfig will skip font cache generating and speed up the font load. The effect is notable on  windows and android(no other device tested, but should be the same).
 
+- QML API: 
 
+    Subtitle.fontFile
+    Subtitle.fontFileForced
+
+- C++ API:
+
+    SubtitleFilter.setFontFile(const QString&)
+    SubtitleFilter.setFontFileForced(bool)
 
