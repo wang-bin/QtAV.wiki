@@ -23,11 +23,11 @@ If there is a default font set, it's able to use the font and disable FontConfig
 
 - QML API: 
 
-    Subtitle.fontFile
-    Subtitle.fontFileForced
+    `Subtitle.fontFile` and `Subtitle.fontFileForced`
+
 
 - C++ API:
 
-    SubtitleFilter.setFontFile(const QString&)
-    SubtitleFilter.setFontFileForced(bool)
+    `SubtitleFilter.setFontFile(const QString&)` and `SubtitleFilter.setFontFileForced(bool)`
+
 
