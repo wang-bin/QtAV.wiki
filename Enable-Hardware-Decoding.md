@@ -10,7 +10,7 @@ If vainfo works, then QtAV should work with VA-API
 
 #### Linux
 
-nvidia-331 works
+nvidia-331 works. I don't know how to enable CUDA for other drivers. Tell me if you know.
 
 #### Windows
 
@@ -31,15 +31,20 @@ CUDA:
 
     QVaraiantHash cuda_opt;
     cuda_opt["surfaces"] = 0; //key is property name, case sensitive
+    cuda_opt["copyMode"] = "ZeroCopy"; // default is "GenericCopy"
     QVariantHash opt;
     opt["CUDA"] = cuda_opt; //key is decoder name, case sensitive
     player.setOptionsForVideoCodec(opt);
 
 
+Since QtAV1.8, CUDA decoder supports ZeroCopy. Run your program with NVIDIA GPU if you have multiple GPUs.
+
+
 VA-API:
 
     QVaraiantHash va_opt;
-    cuda_opt["display"] = "GLX"; //"GLX", "X11", "DRM"
+    va_opt["display"] = "X11"; //"GLX", "X11", "DRM"
+    va_opt["copyMode"] = "ZeroCopy"; // "ZeroCopy", "OptimizedCopy", "GenericCopy". Default is "ZeroCopy" if possible
     QVariantHash opt;
     opt["VAAPI"] = va_opt; //key is decoder name, case sensitive
     player.setOptionsForVideoCodec(opt);
@@ -49,9 +54,10 @@ VA-API:
 Copy mode for GPU decoders was introduced since 1.5.0. Copy mode can be `ZeroCopy`, `LazyCopy`, `OptimizedCopy` and `GenericCopy`.
 
 - ZeroCopy: No data read back from GPU. Directly render the decoded data on GPU. It's the most efficient way. Now it's supported by 
-  * VA-API with libva-x11 and libva-glx
-  * VDA
+  * CUDA
+  * VA-API with libva-x11 and libva-glx. It may not work for vdpau backend.
+  * VDA(OSX), VideoToolbox(OSX, iOS>=8)
   * DXVA with ANGLE. (Desktop OpenGL is not stable now)
-- LazyCopy: Used in VDA
+- LazyCopy: Used in VDA and VideoToolBox
 - OptimizedCopy: Use SSE4.1 for x86 used by DXVA and VA-API(VDA crashes), and NEON for CedarV. SSE4.1 does not work for some GPUs, e.g. NVIDIA GS8400
 - GenericCopy: Use memcpy
