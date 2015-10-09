@@ -84,7 +84,7 @@ qmake will run check the required libraries at the first time, so you must make 
 
 Then qmake will create a cache file `.qmake.cache` in your build dir. Cache file stores the check results, for example, whether portaudio is available. If you want to recheck, you can either delete `.qmake.cache` and run qmake again, or run
 
-    qmake QtAV_source_dir/QtAV.pro  CONFIG+=recheck
+    qmake QtAV_source_dir/QtAV.pro -r "CONFIG+=recheck"
 
 _WARNING_: If you are in windows mingw with sh.exe environment, you may need run qmake twice. I have not found out the reason behind this phenomenon.
 
