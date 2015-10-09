@@ -1,3 +1,5 @@
+Uninstall QtAV SDK before building to avoid header files confliction. Run sdk_uninstall.bat/sh under your build dir
+
 ## 0. Prerequisites
 
 Get QtAV source code
