@@ -1,3 +1,7 @@
+# 请移步至英文版 https://github.com/wang-bin/QtAV/wiki/Build-QtAV
+
+先要卸载已安装的QtAV SDK，运行编译目录下的sdk_uninstall.bat/sh
+
 ## 0. 依赖
 
 FFmpeg (>=1.0) 或 Libav (>=9.0). 强烈建议使用最新的 FFmpeg release版本，我主要用这个. 使用libav可能会导致dxva, vaapi, vda 和 libavfilter 不能使用。
@@ -35,11 +39,11 @@ OpenAL. 要启用所有功能需要安装 XVideo 和 VAAPI 的开发包.
 
 首先你 *必须* 让编译器能找到 FFmpeg 的头文件和库文件.， 否则在 qmake 时会出错。如果你已经把那些文件放到该放的位置了，可以忽略这步。
 
-#### 把头文件和库放到 Qt 头文件和库的目录
+#### 把头文件和库放到 Qt 头文件和库的目录（推荐）
 
 这是让编译器找到 ffmpeg 和其他依赖库最简单的方法
 
-#### 使用环境变量
+#### 使用环境变量（不推荐）
 
 vc 编译器会在环境变量 __*INCLUDE*__ 制定的那些目录搜索头文件， __*LIB*__ 制定的目录搜索库文件，因此如果你使用命令行编译的话可以这样设置环境
 
