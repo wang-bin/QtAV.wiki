@@ -14,8 +14,8 @@ OSX
 
 If you want to use QML module, you have to use QMLPlayer.dmg. But it does not contains QtAVWidgets module. It will be fixed later.
 
-Linx and Windows
-================
+Linux and Windows
+=================
 
 - Download 1.6.0 installer and install
 - Goto install dir and run `sdk_deploy.sh`(linux) or `sdk_deploy.bat`(windows) and follow the guide
