@@ -61,3 +61,16 @@ Copy mode for GPU decoders was introduced since 1.5.0. Copy mode can be `ZeroCop
 - LazyCopy: Used in VDA and VideoToolBox
 - OptimizedCopy: Use SSE4.1 for x86 used by DXVA and VA-API(VDA crashes), and NEON for CedarV. SSE4.1 does not work for some GPUs, e.g. NVIDIA GS8400
 - GenericCopy: Use memcpy
+
+## Status
+  [] D3D11
+  [x] DXVA+ANGLE
+  [] DXVA+NVGL (WIP)
+  [x] CUDA+GL
+  [x] CUDA+EGL (WIP)
+  [] VAAPI+EGL (WIP)
+  [x] VDA+GL
+  [x] VideoToolbox OSX
+  [x] VideoToolbox iOS
+  [] VDPAU
+  [] OMX
