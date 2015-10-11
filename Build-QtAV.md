@@ -12,16 +12,18 @@ FFmpeg>=1.0/Libav>=9.0 is always required. The latest FFmpeg release is recommen
 
 You can download latest [prebuilt FFmpeg](https://sourceforge.net/projects/qtav/files/depends), or [build yourself](https://github.com/wang-bin/build_ffmpeg/wiki)
 
+Libass headers is required if you need ass subtitle rendering support.
+
 
 Other requirements are:
 
 #### Windows
 
-OpenAL(Optional). Since 1.8.0 (or latest code), OpenAL is not required any more. XAudio2 is used instead. XAudio2 supports most windows, from XP to windows 10, WinRT and windows phone. Windows 8 and later natively supports XAudio2. For Windows 7 and older, you have to install DirectX.
+OpenAL(Optional). OpenAL is not required since QtAV1.8.0. XAudio2 is always used instead. XAudio2 supports most windows, from XP to windows 10, WinRT and windows phone. Windows 8 and later natively supports XAudio2. For Windows 7 and older, you have to install [the driver from DirectX](http://sourceforge.net/projects/qtav/files/depends/DXSDK2010_XAudio2_redist.7z/download) to run.
 
 #### OS X, iOS
 
-None. System's OpenAL is used
+None. System OpenAL is used
 
 #### Android
 
@@ -31,9 +33,9 @@ None
 
 OpenAL(recommended) or PulseAudio. To enable all supported features, you must install libass, XVideo and VA-API dev packages.
 
-    sudo apt-get install libopenal-dev libpulse-dev libva-dev libxv-dev libass-dev
+    sudo apt-get install libopenal-dev libpulse-dev libva-dev libxv-dev libass-dev libegl1-mesa-dev
 
-You may have to install VA-API drivers to make VA-API available at runtime. See https://github.com/wang-bin/QtAV/wiki/Enable-Hardware-Decoding
+You may have to [install VA-API drivers](https://github.com/wang-bin/QtAV/wiki/Hardware-Accelerated-Decoding#va-api) to make VA-API available at runtime
 
 
 ## 1. Setup the environment
@@ -67,40 +69,31 @@ If you are building in QtCreator, goto QtCreator's 'Projects' page and add/appen
 
 ![QtCreator Settings](http://wang-bin.github.io/qtav.org/images/qtc-set.jpg "QtCreator Settings")
 
-## 2. Run qmake
+## 2. Build in QtCreator or command line
+- Command line build
 
-For most platforms, just
+  For most platforms, just
 
-    qmake
-    make
+      qmake
+      make -j4 #nmake or jom for msvc
 
-It's strongly recommend not to build in source dir.  
+  It's strongly recommend not to build in source dir(especially OSX).  
 
     mkdir your_build_dir
     cd your_build_dir
     qmake QtAV_source_dir/QtAV.pro
-    make
+    make -j4
 
-qmake will run check the required libraries at the first time, so you must make sure those libraries can be found by compiler.
+  qmake will run check the required libraries at the first time, so you must make sure those libraries can be found by compiler.
 
-Then qmake will create a cache file `.qmake.cache` in your build dir. Cache file stores the check results, for example, whether portaudio is available. If you want to recheck, you can either delete `.qmake.cache` and run qmake again, or run
+  Then qmake will create a cache file `.qmake.cache` in your build dir. Cache file stores the check results, for example, whether portaudio is available. If you want to recheck, you can either delete `.qmake.cache` and run qmake again, or run
 
-    qmake QtAV_source_dir/QtAV.pro -r "CONFIG+=recheck"
+      qmake QtAV_source_dir/QtAV.pro -r "CONFIG+=recheck"
 
 _WARNING_: If you are in windows mingw with sh.exe environment, you may need run qmake twice. I have not found out the reason behind this phenomenon.
 
-## 3. Make
 
-use make, jom, nmake or QtCreator to build it.
-
-
-### Build on Windows
-
-You MUST setup the environment before qmake as mention at the beginning.
-
-#### nmake or jom
-
-Run `qmake` then `nmake` or `jom`
+--------------------------------
 
 #### Visual Studio/MSBuild
 
@@ -120,11 +113,11 @@ NOTE: you may have to put ffmpeg/openal development files in Qt include and lib 
 
 QtCreator will detect VC compiler if it is installed. So it's easy to build in QtCreator
 
-## Build for Android on Windows
+#### Build for Android on Windows
 
 You may get qmake error `libavutil is required, but compiler can not find it`. That's because `mingw32-make.exe` can not be found in the config test step. An workaround is put your `mingw32-make.exe` to one of `%PATH%` dirs
 
-## Build Debian Packages
+#### Build Debian Packages
 
 run
 
@@ -132,7 +125,7 @@ run
 
 in QtAV source tree
 
-## Link to Static FFmpeg and OpenAL
+#### Link to Static FFmpeg and OpenAL
 
 QtAV >=1.4.2 supports linking to static ffmpeg and openal libs. It's disabled by default. To enable it, add
 
@@ -140,7 +133,7 @@ QtAV >=1.4.2 supports linking to static ffmpeg and openal libs. It's disabled by
 
 in $QtAV/.qmake.conf for Qt5 or $QtAV_BUILD_DIR/.qmake.cache
 
-## Ubuntu 12.04 Support
+#### Ubuntu 12.04 Support
 
 If QtAV, FFmpeg and OpenAL are built on newer OS, some symbols will not be found on 12.04. For example, clock_gettime is in both librt and glibc2.17, we must force the linker link against librt because 12.04 glibc does not have that symbol. add
 
@@ -148,7 +141,7 @@ If QtAV, FFmpeg and OpenAL are built on newer OS, some symbols will not be found
 
 to .qmake.conf or .qmake.cache
 
-## CI
+#### CI
 
 - [travis ci for linux and OSX](https://travis-ci.org/wang-bin/QtAV)
 - [appveyor for mingw and vs2013(msbuild+nmake)](https://ci.appveyor.com/project/wang-bin/qtav)
