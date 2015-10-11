@@ -1,4 +1,4 @@
-Uninstall QtAV SDK before building to avoid header files confliction. Run sdk_uninstall.bat/sh under your build dir
+***Uninstall QtAV SDK before building to avoid header files confliction. Run sdk_uninstall.bat/sh under your build dir***
 
 ## 0. Prerequisites
 
@@ -8,11 +8,10 @@ Get QtAV source code
     git submodule update --init
 
 
-FFmpeg (>=1.0) or Libav (>=9.0) is always required. The latest FFmpeg release is recommended (that's what i use).
+FFmpeg>=1.0/Libav>=9.0 is always required. The latest FFmpeg release is recommended (that's what i use).
 
-You can download latest precompiled FFmpeg from [QtAV sourceforge page](https://sourceforge.net/projects/qtav/files/depends), or if you are using Windows you can also download FFmpeg development files from [Zeranoe](http://ffmpeg.zeranoe.com/builds).
+You can download latest [prebuilt FFmpeg](https://sourceforge.net/projects/qtav/files/depends), or [build yourself](https://github.com/wang-bin/build_ffmpeg/wiki)
 
-Another option is to build FFmpeg yourself use `QtAV/scripts/build_ffmpeg.sh`
 
 Other requirements are:
 
@@ -121,6 +120,9 @@ NOTE: you may have to put ffmpeg/openal development files in Qt include and lib 
 
 QtCreator will detect VC compiler if it is installed. So it's easy to build in QtCreator
 
+## Build for Android on Windows
+
+You may get qmake error `libavutil is required, but compiler can not find it`. That's because `mingw32-make.exe` can not be found in the config test step. An workaround is put your `mingw32-make.exe` to one of `%PATH%` dirs
 
 ## Build Debian Packages
 
@@ -145,3 +147,10 @@ If QtAV, FFmpeg and OpenAL are built on newer OS, some symbols will not be found
     CONFIG += glibc_compat
 
 to .qmake.conf or .qmake.cache
+
+## CI
+
+- [travis ci for linux and OSX](https://travis-ci.org/wang-bin/QtAV)
+- [appveyor for mingw and vs2013(msbuild+nmake)](https://ci.appveyor.com/project/wang-bin/qtav)
+
+You can read the build log to see how they works.
