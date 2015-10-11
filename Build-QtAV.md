@@ -2,82 +2,83 @@
 
 ## 0. Prerequisites
 
-Get QtAV source code
+- Get QtAV source code
 
-    git clone https://github.com/wang-bin/QtAV.git
-    git submodule update --init
+  use git
 
+      git clone https://github.com/wang-bin/QtAV.git
+      git submodule update --init
 
-FFmpeg>=1.0/Libav>=9.0 is always required. The latest FFmpeg release is recommended (that's what i use).
+- FFmpeg>=1.0/Libav>=9.0. The latest release is recommended.
 
-You can download latest [prebuilt FFmpeg](https://sourceforge.net/projects/qtav/files/depends), or [build yourself](https://github.com/wang-bin/build_ffmpeg/wiki)
+  You can download latest [prebuilt FFmpeg](https://sourceforge.net/projects/qtav/files/depends), or [build yourself](https://github.com/wang-bin/build_ffmpeg/wiki)
 
-Libass headers is required if you need ass subtitle rendering support.
+- Libass headers is required if you need ass subtitle rendering support.
 
 
 Other requirements are:
 
-#### Windows
+- ***Windows***
 
-OpenAL(Optional). OpenAL is not required since QtAV1.8.0. XAudio2 is always used instead. XAudio2 supports most windows, from XP to windows 10, WinRT and windows phone. Windows 8 and later natively supports XAudio2. For Windows 7 and older, you have to install [the driver from DirectX](http://sourceforge.net/projects/qtav/files/depends/DXSDK2010_XAudio2_redist.7z/download) to run.
+  OpenAL(Optional). OpenAL is not required since QtAV1.8.0. XAudio2 is always used. XAudio2 supports XP~windows 10, WinRT and windows phone. Windows 8 and later natively supports XAudio2. For Windows 7 and older, you have to install [the driver from DirectX](http://sourceforge.net/projects/qtav/files/depends/DXSDK2010_XAudio2_redist.7z/download) to run.
 
-#### OS X, iOS
+- ***OS X, iOS*** None. System OpenAL is used
+- ***Android*** None
+- ***Ubuntu***
 
-None. System OpenAL is used
+  OpenAL(recommended) or PulseAudio. To enable all supported features, you must install libass, XVideo and VA-API dev packages.
 
-#### Android
+      sudo apt-get install libopenal-dev libpulse-dev libva-dev libxv-dev libass-dev libegl1-mesa-dev
 
-None
-
-#### Ubuntu
-
-OpenAL(recommended) or PulseAudio. To enable all supported features, you must install libass, XVideo and VA-API dev packages.
-
-    sudo apt-get install libopenal-dev libpulse-dev libva-dev libxv-dev libass-dev libegl1-mesa-dev
-
-You may have to [install VA-API drivers](https://github.com/wang-bin/QtAV/wiki/Hardware-Accelerated-Decoding#va-api) to make VA-API available at runtime
+  You may have to [install VA-API drivers](https://github.com/wang-bin/QtAV/wiki/Hardware-Accelerated-Decoding#va-api) to make VA-API available at runtime
 
 
 ## 1. Setup the environment
 
-You **MUST** let your compiler know where FFmpeg headers and libraries are. Otherwise you will get an error when running qmake. If they are already be where they should be, just skip this step.
+You **MUST** let your compiler know where FFmpeg headers and libraries are. Otherwise you will get an error when running qmake. If they are already be where they should be, for example you install from apt on ubunt, just skip this step.
 
 Choose one of the following methods.
 
 #### (Recommended) Put FFmpeg headers and libs into Qt directories
 
-This is the simplest and best way to let compilers find ffmpeg and other depend libraries(e.g. OpenAL). Qt header dir and library dir is always be searched. This should work for all platforms, including android, iOS and meego.
+It's the simplest and best way. Qt include and lib dir are always searched in QtAV. It should work for all platforms, including android, iOS, WinRT and meego etc.
+
 
 #### (NOT Recommended)Use Environment Vars
 
-VC
+- VC: `INCLUDE` and `LIB`
 
-    set INCLUDE=ffmpeg_path\include;openal_path\include;%INCLUDE%
-    set LIB=ffmpeg_path\lib;openal_path\lib;%LIB%
+  command line:
 
-GCC in unix shell environment(including mingw with sh.exe):
+      set INCLUDE=ffmpeg_path\include;openal_path\include;%INCLUDE%
+      set LIB=ffmpeg_path\lib;openal_path\lib;%LIB%
 
-    export CPATH=ffmpeg_path/include:openal_path/include:$CPATH
-    export LIBRARY_PATH=ffmpeg_path/lib:openal_path/lib:$LIBRARY_PATH
+- gcc/clang: `CPATH` and `LIBRARY_PATH`
 
-GCC on windows cmd.exe environment without UNIX Shell:
+  unix shell environment(including mingw with sh.exe) command line
 
-    set CPATH=ffmpeg_path\include;openal_path\include;%CPATH%
-    set LIBRARY_PATH=ffmpeg_path\lib;openal_path\lib;%LIBRARY_PATH%
+      export CPATH=ffmpeg_path/include:openal_path/include:$CPATH
+      export LIBRARY_PATH=ffmpeg_path/lib:openal_path/lib:$LIBRARY_PATH
 
-If you are building in QtCreator, goto QtCreator's 'Projects' page and add/append the environment/values.
+  windows cmd.exe environment without UNIX Shell command line
 
-![QtCreator Settings](http://wang-bin.github.io/qtav.org/images/qtc-set.jpg "QtCreator Settings")
+      set CPATH=ffmpeg_path\include;openal_path\include;%CPATH%
+      set LIBRARY_PATH=ffmpeg_path\lib;openal_path\lib;%LIBRARY_PATH%
+
+- If build in QtCreator, open 'Projects' page and add/append the environment/values.
+
+  ![QtCreator Settings](http://wang-bin.github.io/qtav.org/images/qtc-set.jpg "QtCreator Settings")
+
 
 ## 2. Build in QtCreator or command line
 - Command line build
 
-  For most platforms, just
+  For most platforms, just run
 
       qmake
       make -j4 #nmake or jom for msvc
 
-  It's strongly recommend not to build in source dir(especially OSX).  
+  It's strongly recommended not to build in source dir(especially OSX).  
 
     mkdir your_build_dir
     cd your_build_dir
