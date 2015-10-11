@@ -6,7 +6,13 @@ Install vainfo libva-dev, libva-intel-vaapi-driver(intel gpu), xvba-va-driver(AT
 
 If vainfo works, then QtAV should work with VA-API
 
+#### EGL
+
+Since Qt5.5, you can enable EGL by setting environment var `QT_XCB_GL_INTEGRATION=xcb_egl`
+
 ### CUDA
+
+OpenGL desktop mode supports 0-copy
 
 #### Linux
 
@@ -19,7 +25,7 @@ Install latest nvidia driver.
 
 ### DXVA
 
-
+Run in OpenGL ES2 mode (ANGLE) to enable 0-copy. 0-copy in OpenGL desktop mode only supports some new intel GPUs.
 
 ## Developer
 
@@ -65,14 +71,27 @@ Copy mode for GPU decoders was introduced since 1.5.0. Copy mode can be `ZeroCop
 
 ### Status
 
-- [ ] D3D11
-- [x] DXVA+ANGLE
-- [ ] DXVA+NVGL (WIP)
-- [x] CUDA+GL
-- [x] CUDA+EGL (WIP)
-- [ ] VAAPI+EGL (WIP)
-- [x] VDA+GL
-- [x] VideoToolbox OSX
-- [x] VideoToolbox iOS
+- D3D11
+ * [ ] Copy
+ * [ ] EGL (D3D11)
+- DXVA
+ * [x] Copy
+ * [x] EGL (D3D9)
+ * [ ] OpenGL (WIP)
+- CUDA
+ * [x] Copy
+ * [ ] EGL (WIP)
+ * [x] OpenGL
+- VA-API
+ * [x] Copy
+ * [ ] EGL DMA
+ * [x] EGL TFP
+ * [x] GLX TFP
+- VDA
+ * [x] Copy
+ * [x] OpenGL
+- VideoToolbox
+ * [x] OSX Copy+OpenL
+ * [ ] iOS
 - [ ] VDPAU
 - [ ] OMX
