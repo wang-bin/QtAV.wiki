@@ -4,11 +4,8 @@ Get prebuilt packages from https://sourceforge.net/projects/qtav/files/depends
 
 extract and put `include/*` `lib/*` to `QtInstallDir/{include,lib}`
 
-You can build ffmpeg your self: https://github.com/wang-bin/QtAV/wiki/Build-FFmpeg
-
 ## QtCreator
 Download the binary archive: [QtCreator](http://qt-project.org/downloads)
-I used version 3.2.0
 
 Unpack it where you like, e.g. '/opt/qtcreator'
 
