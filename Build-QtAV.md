@@ -25,7 +25,7 @@ Other requirements are:
 - ***OS X, iOS*** None. System OpenAL is used
 - ***Android***
 
-On Windows you must put `mingw32-make.exe` in one of `%PATH%` to avoid qmake error.
+  On Windows you must put `mingw32-make.exe` in one of `%PATH%` to avoid qmake error.
 
 - ***Ubuntu***
 
