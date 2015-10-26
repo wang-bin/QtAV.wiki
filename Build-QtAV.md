@@ -23,7 +23,10 @@ Other requirements are:
   OpenAL(Optional). OpenAL is not required since QtAV1.8.0. XAudio2 is always used. XAudio2 supports XP~windows 10, WinRT and windows phone. Windows 8 and later natively supports XAudio2. For Windows 7 and older, you have to install [the driver from DirectX](http://sourceforge.net/projects/qtav/files/depends/DXSDK2010_XAudio2_redist.7z/download) to run.
 
 - ***OS X, iOS*** None. System OpenAL is used
-- ***Android*** None
+- ***Android***
+
+On Windows you must put `mingw32-make.exe` in one of `%PATH%` to avoid qmake error.
+
 - ***Ubuntu***
 
   OpenAL(recommended) or PulseAudio. To enable all supported features, you must install libass, XVideo and VA-API dev packages.
