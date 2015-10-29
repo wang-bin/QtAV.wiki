@@ -1,6 +1,6 @@
 ## FFmpeg
 
-Get prebuilt packages from https://sourceforge.net/projects/qtav/files/depends
+Get prebuilt packages for android from http://sourceforge.net/projects/qtav/files/depends/FFmpeg/android/
 
 extract and put `include/*` `lib/*` to `QtInstallDir/{include,lib}`
 
@@ -48,8 +48,8 @@ Check Android kit in the checkbox.
 An empty project will be created.
 
 ```C
-import QtQuick 2.2
-import QtQuick.Window 2.1
+import QtQuick 2.5
+import QtQuick.Window 2.2
 
 Window {
     visible: true
@@ -73,9 +73,9 @@ Window {
 Change the above into the following:
 
 ```C
-import QtQuick 2.2
-import QtQuick.Window 2.1
-import QtAV 1.3
+import QtQuick 2.5
+import QtQuick.Window 2.2
+import QtAV 1.6
 
 Window {
     id: window1
