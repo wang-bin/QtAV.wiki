@@ -46,6 +46,12 @@ Choose one of the following methods.
 
 It's the simplest and best way. Qt include and lib dir are always searched in QtAV. It should work for all platforms, including android, iOS, WinRT and meego etc.
 
+You can build and install FFmpeg easily into your Qt directory (mac and linux) by:
+
+    ./configure --prefix=/PATH_TO_YOUR_QT_DIR/Qt/5.5/clang_64
+    make
+    make install
+
 
 #### (NOT Recommended)Use Environment Vars
 
