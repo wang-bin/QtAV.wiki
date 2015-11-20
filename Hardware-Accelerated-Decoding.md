@@ -8,7 +8,7 @@ If vainfo works, then QtAV should work with VA-API
 
 #### EGL
 
-Since Qt5.5, you can enable EGL by setting environment var `QT_XCB_GL_INTEGRATION=xcb_egl`
+Since Qt5.5, you can enable EGL by setting environment var `QT_XCB_GL_INTEGRATION=xcb_egl`. If EGL is used, VA-API can get the best performance.
 
 ### CUDA
 
@@ -49,7 +49,7 @@ Since QtAV1.8, CUDA decoder supports ZeroCopy. Run your program with NVIDIA GPU 
 VA-API:
 
     QVaraiantHash va_opt;
-    va_opt["display"] = "X11"; //"GLX", "X11", "DRM"
+    va_opt["display"] = "X11"; //"GLX", "X11", "DRM", "EGL"
     va_opt["copyMode"] = "ZeroCopy"; // "ZeroCopy", "OptimizedCopy", "GenericCopy". Default is "ZeroCopy" if possible
     QVariantHash opt;
     opt["VAAPI"] = va_opt; //key is decoder name, case sensitive
@@ -84,7 +84,8 @@ Copy mode for GPU decoders was introduced since 1.5.0. Copy mode can be `ZeroCop
  * [x] OpenGL
 - VA-API
  * [x] Copy
- * [ ] EGL DMA
+ * [ ] EGL DRM
+ * [x] EGL DMA
  * [x] EGL TFP
  * [x] GLX TFP
 - VDA
