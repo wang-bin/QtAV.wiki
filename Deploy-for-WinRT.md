@@ -2,20 +2,22 @@ Windows store app is supported since QtAV 1.9.0. QtAV depends on ffmpeg dlls, so
 
 Qt5.5 and 5.6 + WinRT x64 and phone 8.1 are tested.
 
-- Before Build
+- **Before Build**
 
-Copy ffmpeg development files and runtime dlls to Qt include, lib and bin dir
+ Copy ffmpeg development files and runtime dlls to Qt include, lib and bin dir. You can use https://github.com/wang-bin/build_ffmpeg to build ffmpeg for winrt (it is a submodule under QtAV/tools).
 
-- Build
+- **Build**
 
-You can build QtAV in QtCreator. Visual studio is not necessary unless you want to publish your app.
+  You can build QtAV in QtCreator. Visual studio is not necessary unless you want to publish your app.
 
-- After Build
+- **After Build**
 
-Run sdk_install.bat under build dir
+  Run sdk_install.bat under build dir
 
 
 ### Now Start To Deploy
+
+You can code and run your app in QtCreator. But visual studio is the only choice to publish your app.
 
 QtCreator
 =========
@@ -53,7 +55,7 @@ The first column is the file to copy, the second column is the target path(paren
 Visual Studio
 =============
 
-I find that in your qmake project, you can use `DEPLOYMENT` var to add additional files to deploy. The official document says this var is only for wince. But winrt seems fine too. Read `QtAV/examples/QMLPlayer/QMLPlayer_sdk.pro` for detail.
+I find that the var `DEPLOYMENT` in of qmake can add additional files for VS to deploy. The official document says this var is only for wince. But winrt seems fine too. Read `QtAV/examples/QMLPlayer/QMLPlayer_sdk.pro` for detail.
 
 First, you have to create vs project. For example
 
