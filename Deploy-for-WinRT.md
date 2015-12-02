@@ -1,6 +1,6 @@
 Windows store app is supported since QtAV 1.9.0. QtAV depends on ffmpeg dlls, so you have to deploy all those dlls too. But it seems that Qt does not give us a solution.
 
-Qt5.5 and 5.6 is tested.
+Qt5.5 and 5.6 + WinRT x64 and phone 8.1 are tested.
 
 - Before Build
 
