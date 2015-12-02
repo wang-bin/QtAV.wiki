@@ -22,6 +22,8 @@ You can code and run your app in QtCreator. But visual studio is the only choice
 QtCreator
 =========
 
+For PC app, simply copy the dlls to bin dir under build dir. The follow is how to deploy to your phone.
+
 windeployqt only deploys Qt own modules and files. You have to add QtAV dlls and depended dlls yourself. I find that windeployqt will create `AppxMenifest.map` which contains the files to be deployed. `winrtrunner` then reads `AppxMenifest.map` and creates an app package and install to your device. So you can add your files in `AppxMenifest.map`.
 
 In QtCreator if you click `Run` located in the left side, qtcreator will run windeployqt first, all your changes in `AppxMenifest.map` will be overwritten. So you can click `Run` only once(the first package is incomplete) to open `Application Output` panel. There you can clik `run/stop` without deployment. Then change `AppxMenifest.map`. At last, click the `run/stop` button to create a complete package and install to your device.
