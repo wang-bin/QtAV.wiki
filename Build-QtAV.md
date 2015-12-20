@@ -15,12 +15,13 @@
 
 - Libass headers is required if you need ass subtitle rendering support.
 
+For windows, download http://sourceforge.net/projects/qtav/files/depends/QtAV-depends-windows-x86%2Bx64.7z/download and using `bin, include, lib` in the package is enough to build.
 
 Other requirements are:
 
 - ***Windows***
 
-  OpenAL(Optional). OpenAL is not required since QtAV1.8.0. XAudio2 is always used. XAudio2 supports XP~windows 10, WinRT and windows phone. Windows 8 and later natively supports XAudio2. For Windows 7 and older, you have to install [the driver from DirectX](http://sourceforge.net/projects/qtav/files/depends/DXSDK2010_XAudio2_redist.7z/download) to run.
+  OpenAL(Optional). OpenAL is not required since QtAV1.8.0. XAudio2 is always used. XAudio2 supports XP~windows 10 and Windows Store apps. Windows 8 and later natively supports XAudio2. For Windows 7 and older, you have to install [the driver from DirectX](http://sourceforge.net/projects/qtav/files/depends/DXSDK2010_XAudio2_redist.7z/download) to run.
 
 - ***OS X, iOS*** None. System OpenAL is used
 - ***Android***
@@ -45,13 +46,6 @@ Choose one of the following methods.
 #### (Recommended) Put FFmpeg headers and libs into Qt directories
 
 It's the simplest and best way. Qt include and lib dir are always searched in QtAV. It should work for all platforms, including android, iOS, WinRT and meego etc.
-
-You can build and install FFmpeg easily into your Qt directory (mac and linux) by:
-
-    ./configure --prefix=/PATH_TO_YOUR_QT_DIR/Qt/5.5/clang_64
-    make
-    make install
-
 
 #### (NOT Recommended)Use Environment Vars
 
@@ -84,19 +78,16 @@ You can build and install FFmpeg easily into your Qt directory (mac and linux) b
 
   For most platforms, just run
 
-      qmake
-      make -j4 #nmake or jom for msvc
-
-  It's strongly recommended not to build in source dir(especially OSX).  
-
     mkdir your_build_dir
     cd your_build_dir
     qmake QtAV_source_dir/QtAV.pro
     make -j4
 
-  qmake will run check the required libraries at the first time, so you must make sure those libraries can be found by compiler.
+  It's strongly recommended not to build in source dir(especially OSX).  
 
-  Then qmake will create a cache file `.qmake.cache` in your build dir. Cache file stores the check results, for example, whether portaudio is available. If you want to recheck, you can either delete `.qmake.cache` and run qmake again, or run
+  qmake will check the required libraries to make sure they can be found by compiler.
+
+  Then qmake will create a cache file `.qmake.cache` in your build dir. Cache file stores the dependencies check results, for example, whether openal is available. If you want to recheck, you can either delete `.qmake.cache` and run qmake again, or run
 
       qmake QtAV_source_dir/QtAV.pro -r "CONFIG+=recheck"
 
@@ -117,7 +108,6 @@ Then sln and vcxproj(vcproj) files will be created. Run `msbuild /m` to build th
 
 Another solution is using Qt vs plugin. It will help you to load qmake projects(not tested).
 
-NOTE: you may have to put ffmpeg/openal development files in Qt include and lib dir!
 
 #### QtCreator With MSVC
 
@@ -156,4 +146,4 @@ to .qmake.conf or .qmake.cache
 - [travis ci for linux and OSX](https://travis-ci.org/wang-bin/QtAV)
 - [appveyor for mingw and vs2013(msbuild+nmake)](https://ci.appveyor.com/project/wang-bin/qtav)
 
-You can read the build log to see how they works.
+You can read the build log to see how they work.
