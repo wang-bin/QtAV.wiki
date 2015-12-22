@@ -1,4 +1,5 @@
 Since 1.5.0. OSX is supported now.
+
 Since 1.6.0, deploying QtAV SDK without source code and build is supported by prebuilt release packages. 
 
 **Make sure you have the same Qt major&minor version as QtAV release packages and same same compiler(mingw or vc)**
@@ -10,7 +11,7 @@ OSX
 - Install player to `/Applications`
 - run `/Applications/player.app/sdk_osx.sh ~/Qt5.5.0/5.5/clang_64/lib` to install QtAV libraries to Qt library dir(here assume your Qt is installed in ~/Qt5.5.0) or just run `/Applications/player.app/sdk_osx.sh` and follow the guide
 
-If you want to use QML module, you have to use QMLPlayer.dmg. But it does not contains QtAVWidgets module. It will be fixed later.
+If you want to use QML module, you have to use QMLPlayer.dmg. It also includes QtAVWidgets module since 1.9.0.
 
 Linux and Windows
 =================
