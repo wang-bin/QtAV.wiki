@@ -35,3 +35,5 @@ In the latest code, `examples/simpleplayer_sdk` is a complete example to show ho
 ### Link Error
 
 Because qt automatically rename the module if it's name contains `Qt`, so you may get `cannot find -lQt5AVWidgets`. As a temporary workaround, please manually rename `libQtAVWidgets.so` to `libQt5AVWidgets.so` (windows is Qt5AV.lib or Qt5AV.a) in `$QTDIR/lib`. `-lQt5AV` error is the same.
+
+It should be fixed in 1.9.0
