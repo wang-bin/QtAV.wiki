@@ -16,6 +16,10 @@ fontsDir: `QStandardPaths::standardLocations(QStandardPaths::FontsLocation).firs
 
 If fonts dir contains "default.ttf", it will be the default font if default font is not set.
 
+If fonts dir contains to many font files, the lookup speed will slow down.
+
+**WinRT**: fonts dir is ignored because calling `ass_set_fonts_dir()` with an valid fonts dir can cause crash 
+
 ### Disable Font Provider
 
 If there is a default font set, it's able to use the font and disable font provider (for example fontconfig). Disabling font provider will skip font cache generating(fontconfig), font lookup and speed up the font load. The effect is notable on windows and android(no other device tested, but should be the same).
