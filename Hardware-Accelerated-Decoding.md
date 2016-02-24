@@ -93,7 +93,7 @@ Copy mode for GPU decoders was introduced since 1.5.0. Copy mode can be `ZeroCop
  * [x] Copy
  * [x] OpenGL
 - VideoToolbox
- * [x] OSX Copy+OpenGL
- * [ ] iOS
+ * [x] OSX Copy/0-Copy
+ * [x] iOS Copy/0-Copy
 - [ ] VDPAU
 - [ ] OMX
