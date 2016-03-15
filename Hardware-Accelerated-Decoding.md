@@ -14,11 +14,11 @@ If EGL is used, you can use zero copy for X11, DRM display. Otherwise, zero copy
 
 ### CUDA
 
-OpenGL desktop mode supports 0-copy. To use 0-copy, make sure your program runs with NVIDIA GPU (on Optimus). `DirectCopy` is the default. Just a little slower than 0-copy, bust faster than any other players (for example players using lavfilters).
+OpenGL desktop mode supports 0-copy. To use 0-copy, make sure your program runs with NVIDIA GPU (on Optimus). `DirectCopy` is the default.
 
 #### Linux
 
-nvidia-331 works. I don't know how to enable CUDA for other drivers. Tell me if you know.
+nvidia-331 worked. I don't know how to enable CUDA for other drivers. Tell me if you know.
 
 #### Windows
 
