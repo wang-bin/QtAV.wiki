@@ -27,7 +27,7 @@ Install latest nvidia driver.
 
 ### DXVA
 
-Run in OpenGL ES2 mode (ANGLE) to enable 0-copy. 0-copy in OpenGL desktop mode only supports some new intel GPUs.
+Run in OpenGL ES2 mode (ANGLE) to enable 0-copy. 0-copy in OpenGL desktop mode only supports some new intel GPUs in my tests, maybe also supports AMD.
 
 ## Developer
 
