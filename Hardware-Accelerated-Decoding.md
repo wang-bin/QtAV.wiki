@@ -14,7 +14,7 @@ If EGL is used, you can use zero copy for X11, DRM display. Otherwise, zero copy
 
 ### CUDA
 
-OpenGL desktop mode supports 0-copy
+OpenGL desktop mode supports 0-copy. To use 0-copy, make sure your program runs with NVIDIA GPU (on Optimus). `DirectCopy` is the default. Just a little slower than 0-copy, bust faster than any other players (for example players using lavfilters).
 
 #### Linux
 
@@ -39,7 +39,7 @@ CUDA:
 
     QVaraiantHash cuda_opt;
     cuda_opt["surfaces"] = 0; //key is property name, case sensitive
-    cuda_opt["copyMode"] = "ZeroCopy"; // default is "GenericCopy"
+    cuda_opt["copyMode"] = "ZeroCopy"; // default is "DirectCopy"
     QVariantHash opt;
     opt["CUDA"] = cuda_opt; //key is decoder name, case sensitive
     player.setOptionsForVideoCodec(opt);
