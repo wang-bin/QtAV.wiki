@@ -1,9 +1,8 @@
 # [QtAV](http://www.qtav.org)  [![Build Status](https://travis-ci.org/wang-bin/QtAV.svg)](https://travis-ci.org/wang-bin/QtAV) [![Appveyor](https://ci.appveyor.com/api/projects/status/github/wang-bin/qtav?svg=true&passingText=windows%20-%20OK)](https://ci.appveyor.com/project/wang-bin/qtav)
 
-QtAV is a multimedia playback library based on Qt and FFmpeg. It can help you to write a player
+QtAV is a multimedia framework based on Qt and FFmpeg/Libav. It can help you to write a player
 with less effort than ever before.
 
-QtAV has been added to FFmpeg projects page [http://ffmpeg.org/projects.html](http://ffmpeg.org/projects.html)
 
 **QtAV is free software licensed under the term of LGPL v2.1. The player example is licensed under GPL v3.  If you use QtAV or its constituent libraries,
 you must adhere to the terms of the license in question.**
@@ -13,16 +12,16 @@ you must adhere to the terms of the license in question.**
 
 ### Features
 
-QtAV can meet your most demands
-
-- Hardware decoding suppprt: DXVA2, VAAPI, VDA/VideoToolbox, CedarX, CUDA(the 1st player support CUDA on linux?)
-- OpenGL and ES2 support for almost all formats including Hi10P videos (The 1st player/library support 10bit in ES2? VLC, XBMC, mplayer does not support now)
-- Real time preview
+- Support all platforms: desktop windows, linux, OSX, android, windows phone, iOS, sailfish [Download](http://www.qtav.org/install.html)
+- Hardware decoding suppprt: DXVA2, VAAPI, VDA, VideoToolbox(OSX, iOS(, CedarX, CUDA(the 1st player support CUDA on linux?)
+- Fastest CUDA decoding and rendering. Better than MPC+LAVFilters, PotPlayer etc.
+- OpenGL and ES2/3 support for almost all formats including >8bit(for example 10bit, 12bit) videos (The 1st player/library support 10bit in ES2? VLC, XBMC)
+- Real time progress bar preview
 - Video capture in rgb and yuv format
 - OSD and custom filters
 - Filters in libavfilter, for example stero3d, blur
 - Subtitle track select. Dynamic change FFmpeg and libass engine
-- Play frame by frame
+- Step forward/backward 1 frame
 - Playback speed control
 - Variant streams: locale file, http, rtsp etc. and your custom streams
 - Audio channel, tracks and external audio tracks
@@ -45,8 +44,7 @@ QtAV can meet your most demands
 
 [![Qt](http://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Qt_logo.svg/64px-Qt_logo.svg.png "Qt4.8 or Qt5")](http://www.qt.io)
 [![FFmpeg](http://ffmpeg.org/ffmpeg-logo.png "(>=1.0)Latest version is recommanded")](http://ffmpeg.org)
-[![Libav](http://libav.org/libav-logo-text.png ">=9.0")](http://libav.org)
-![OpenAL](http://upload.wikimedia.org/wikipedia/zh/2/28/OpenAL_logo.png "OpenAL or OpenAL soft")
+[![Libav](https://libav.org/static/img/libav-logo-text.png ">=9.0")](http://libav.org)
 
 **The required development files to build QtAV can be found in sourceforge
 page: [depends](https://sourceforge.net/projects/qtav/files/depends)**
@@ -133,9 +131,7 @@ Run `player -h`
 Screenshots
 ----------
 
-Use QtAV in QML with OpenGL shaders(example is from qtmultimedia. But qtmultimedia is replaced by QtAV)
-
-![Alt text](https://sourceforge.net/p/qtav/screenshot/QtAV-QML-Shader.jpg "QtAV QML Shaders")
+![Alt text](http://www.qtav.org/screenshots/QtAV-iOS-VideoToolbox.jpg "QtAV on iOS with VideoToolbox hardware decoding")
 
 ![Alt text](http://www.qtav.org/screenshots/player-OSX.jpg "player on OSX")
 
