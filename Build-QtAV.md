@@ -147,3 +147,10 @@ to .qmake.conf or .qmake.cache
 - [appveyor for mingw and vs2013(msbuild+nmake)](https://ci.appveyor.com/project/wang-bin/qtav)
 
 You can read the build log to see how they work.
+
+
+### Build Error
+
+- qmake error `Checking for avutil... no`
+
+Make sure ffmpeg headers and libs can be found by compiler. Read config.log in build dir for details.
