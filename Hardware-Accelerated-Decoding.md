@@ -25,9 +25,10 @@ nvidia-331 worked. I don't know how to enable CUDA for other drivers. Tell me if
 Install latest nvidia driver.
 
 
-### DXVA
+### DXVA/D3D11
 
-Run in OpenGL ES2 mode (ANGLE) to enable 0-copy. 0-copy in OpenGL desktop mode only supports some new intel GPUs in my tests, maybe also supports AMD.
+D3D11 decoder is supported for windows store.
+Run in OpenGL ES2 mode (ANGLE) to enable 0-copy. DXVA 0-copy in OpenGL desktop mode only supports some new intel GPUs in my tests, maybe also supports AMD.
 
 ## Developer
 
@@ -74,12 +75,12 @@ Copy mode for GPU decoders was introduced since 1.5.0. Copy mode can be `ZeroCop
 ### Status
 
 - D3D11
- * [ ] Copy
- * [ ] EGL (D3D11)
+ * [x] Copy
+ * [x] EGL (D3D11)
 - DXVA
  * [x] Copy
  * [x] EGL (D3D9)
- * [ ] OpenGL (WIP)
+ * [x] OpenGL
 - CUDA
  * [x] Copy
  * [ ] EGL (WIP)
