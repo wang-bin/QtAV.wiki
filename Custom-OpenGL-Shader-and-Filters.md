@@ -4,7 +4,7 @@ A custom `VideoShader` can be used through `OpenGLVideo.setUserShader(VideoShade
 
 `VideoShaderObject` and `DynamicShaderObject` take advantages of QObject meta property and dynamic property features. It's possible to dynamically edit and apply shader code when rendering using `DynamicShaderObject`. `DynamicShaderObject` is also used in QML as `VideoShader` type.
 
-Examples: examples/shader, glslfilter
+Examples: [shaders](https://github.com/wang-bin/QtAV/tree/master/examples/filters), [glsl filter](https://github.com/wang-bin/QtAV/tree/master/examples/glslfilter)
 
 ### QML AudioFilter/VideoFilter
 
