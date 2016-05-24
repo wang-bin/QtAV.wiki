@@ -76,10 +76,12 @@ Copy mode for GPU decoders was introduced since 1.5.0. Copy mode can be `ZeroCop
 
 - D3D11
  * [x] Copy
- * [x] EGL (D3D11)
+ * [x] EGL RGB (D3D11)
+ * [ ] EGL YUV
 - DXVA
  * [x] Copy
  * [x] EGL (D3D9)
+ * [ ] EGL DXVAHD
  * [x] OpenGL
 - CUDA
  * [x] Copy
