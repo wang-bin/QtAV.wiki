@@ -1,5 +1,7 @@
 ***Uninstall QtAV SDK before building to avoid header files confliction. Run sdk_uninstall.bat/sh under your build dir***
 
+Shadow build is recommended (required for mac build).
+
 ## 0. Prerequisites
 
 - Get QtAV source code
