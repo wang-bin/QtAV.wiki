@@ -18,7 +18,7 @@ OpenGL desktop mode supports 0-copy. To use 0-copy, make sure your program runs 
 
 #### Linux
 
-nvidia-331 worked. I don't know how to enable CUDA for other drivers. Tell me if you know.
+On ubuntu 16.04, nvidia-361-updates should work.
 
 #### Windows
 
