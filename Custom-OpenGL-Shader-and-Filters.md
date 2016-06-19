@@ -23,3 +23,5 @@ A `VideoFilter` can be installed to `MediaPlayer`/`AVPlayer` or `VideoOutput2` a
         ...
         videoFilters: [vf]
     }
+
+Examples: [avfilter](https://github.com/wang-bin/QtAV/tree/master/examples/qml/filter.qml), [glsl filter](https://github.com/wang-bin/QtAV/tree/master/qml/glslfilter.qml)
