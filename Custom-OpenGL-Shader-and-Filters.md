@@ -6,6 +6,8 @@ A custom `VideoShader` can be used through `OpenGLVideo.setUserShader(VideoShade
 
 Examples: [shaders](https://github.com/wang-bin/QtAV/tree/master/examples/filters), [glsl filter](https://github.com/wang-bin/QtAV/tree/master/examples/glslfilter)
 
+![](http://www.qtav.org/blog/images/player-glslfilter.jpg)
+
 ### QML AudioFilter/VideoFilter
 
 A QML `AudioFilter/VideoFilter` can be type of `AVFilter` and `UserFilter`. `VideoFilter` can also be type of `VideoFilter .GLSLFilter`. `AVFilter` is the default type. The supported filters can be retrieved by `supportedAVFilters` property. The `avfilter` property is avfilter options.
