@@ -16,6 +16,8 @@ A `VideoFilter` can set a `VideoShader` as it's `shader` property to use custom 
 
 A `VideoFilter` can be installed to `MediaPlayer`/`AVPlayer` or `VideoOutput2` as it's target. Only 1 target can be installed to for 1 filter. You can use an array of filters as a filter chain for `MediaPlayer.videoFilters`/`AVPlayer.videoFilters` and `VideoOutput2.filters`
 
+    import QtAV 1.7
+    ...
     VideoFilter {
         id: vf
         avfilter: "negate"
