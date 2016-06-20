@@ -151,6 +151,6 @@ Screenshots
 
 > Copyright &copy; Wang Bin wbsecg1@gmail.com
 
-> Shanghai University->S3 Graphics->Deepin, Shanghai, China
+> Shanghai University->S3 Graphics->Deepin->PPTV, Shanghai, China
 
 > 2013-01-21
