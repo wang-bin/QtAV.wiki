@@ -16,6 +16,7 @@ you must adhere to the terms of the license in question.**
 - Hardware decoding suppprt: DXVA2, D3D11(store/desktop), VAAPI, VDA, VideoToolbox(OSX, iOS), CedarX, CUDA(the 1st player support CUDA on linux?)
 - Fastest CUDA decoding and rendering. Better than MPC+LAVFilters, PotPlayer etc.
 - OpenGL and ES2/3 support for almost all formats including >8bit(for example 10bit, 12bit) videos (The 1st player/library support 10bit in ES2? VLC, XBMC)
+- Custom OpenGL shader and GLSL filters
 - Real time progress bar preview
 - Video capture in rgb and yuv format
 - OSD and custom filters
