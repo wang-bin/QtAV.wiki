@@ -19,6 +19,8 @@ OSX is a little different because the shared library id must be modified but sdk
 
   (In Qt5, if QtWidgets module and QtAV widget based renderers are not required by your project, you can simply add `QT += av`)
 
+  There is an template pro you can use: https://github.com/wang-bin/QtAV/blob/master/tools/qtav_app_template.pro
+
 - C++ Code
 
   add 
