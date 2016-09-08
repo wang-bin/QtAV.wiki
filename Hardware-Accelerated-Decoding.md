@@ -38,7 +38,7 @@ Run in OpenGL ES2 mode (ANGLE) to enable 0-copy. DXVA 0-copy in OpenGL desktop m
 
 CUDA:
 
-    QVaraiantHash cuda_opt;
+    QVariantHash cuda_opt;
     cuda_opt["surfaces"] = 0; //key is property name, case sensitive
     cuda_opt["copyMode"] = "ZeroCopy"; // default is "DirectCopy"
     QVariantHash opt;
@@ -51,7 +51,7 @@ Since QtAV1.8, CUDA decoder supports ZeroCopy. Run your program with NVIDIA GPU 
 
 VA-API:
 
-    QVaraiantHash va_opt;
+    QVariantHash va_opt;
     va_opt["display"] = "X11"; //"GLX", "X11", "DRM"
     va_opt["copyMode"] = "ZeroCopy"; // "ZeroCopy", "OptimizedCopy", "GenericCopy". Default is "ZeroCopy" if possible
     QVariantHash opt;
