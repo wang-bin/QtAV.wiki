@@ -80,10 +80,12 @@ It's the simplest and best way. Qt include and lib dir are always searched in Qt
 
   For most platforms, just run
 
+```
     mkdir your_build_dir
     cd your_build_dir
     qmake QtAV_source_dir/QtAV.pro
     make -j4
+```
 
   It's strongly recommended not to build in source dir(especially OSX).  
 
