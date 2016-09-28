@@ -8,8 +8,10 @@ Shadow build is recommended (required for mac build).
 
   use git
 
-      git clone https://github.com/wang-bin/QtAV.git
-      git submodule update --init
+  ```
+  git clone https://github.com/wang-bin/QtAV.git
+  git submodule update --init
+  ```
 
 - FFmpeg>=1.0/Libav>=9.0. The latest release is recommended.
 
@@ -74,6 +76,12 @@ It's the simplest and best way. Qt include and lib dir are always searched in Qt
 
   ![QtCreator Settings](http://wang-bin.github.io/qtav.org/images/qtc-set.jpg "QtCreator Settings")
 
+- If using OSX and your `ffmpeg` is installed via brew (`brew install ffmpeg`), you can:
+  ```
+  export CPATH=/usr/local/Cellar/ffmpeg/[VERSION]/include:$CPATH
+  export LIBRARY_PATH=/usr/local/Cellar/ffmpeg/[VERSION]/lib:$LIBRARY_PATH
+  ~/Qt/5.7/clang_64/bin/qmake [QtAV Repo Directory]/QtAV.pro
+  ```
 
 ## 2. Build in QtCreator or command line
 - Command line build
