@@ -88,21 +88,21 @@ It's the simplest and best way. Qt include and lib dir are always searched in Qt
 
   For most platforms, just run
 
-```
-    mkdir your_build_dir
-    cd your_build_dir
-    qmake QtAV_source_dir/QtAV.pro
-    make -j4
-```
+  ```
+  mkdir your_build_dir
+  cd your_build_dir
+  qmake QtAV_source_dir/QtAV.pro
+  make -j4
+  ```
 
   It's strongly recommended not to build in source dir(especially OSX).  
 
   qmake will check the required libraries to make sure they can be found by compiler.
 
   Then qmake will create a cache file `.qmake.cache` in your build dir. Cache file stores the dependencies check results, for example, whether openal is available. If you want to recheck, you can either delete `.qmake.cache` and run qmake again, or run
-
-      qmake QtAV_source_dir/QtAV.pro -r "CONFIG+=recheck"
-
+  ```
+  qmake QtAV_source_dir/QtAV.pro -r "CONFIG+=recheck"
+  ```
 _WARNING_: If you are in windows mingw with sh.exe environment, you may need run qmake twice. I have not found out the reason behind this phenomenon.
 
 
