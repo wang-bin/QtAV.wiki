@@ -28,11 +28,22 @@ There are 2 ways to install QtAV SDK:
 
   add 
 
-      #include <QtAV>
-      #include <QtAVWidgets>
-
+  ```cpp
+  #include <QtAV>
+  #include <QtAVWidgets>
+  ```
   Make sure `QtAV::Widgets::registerRenderers()` is called before creating a renderer.
 
+- QML Code
+  ```qml
+  import QtAV 1.6
+  ```
+
+  If your QtCreator cannot recognize QtAV in QML code, maybe can try add following line in `*.pro`
+
+  ```
+  QML_IMPORT_PATH += [QtAVSourceCodeDir]/qml
+  ```
 ### Try the Example
 
 In the latest code, `examples/simpleplayer_sdk` is a complete example to show how to use QtAV SDK to write an multimedia app. You can use `simpleplayer_sdk.pro` as a template.
