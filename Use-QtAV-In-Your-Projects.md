@@ -4,8 +4,12 @@ For QtAV version >= 1.3.4, QtAV can be installed as Qt5 modules easily. Integrat
 - Install QtAV SDK
  * Install without building QtAV https://github.com/wang-bin/QtAV/wiki/Deploy-SDK-Without-Building-QtAV
  * Or download the latest QtAV code and build by yourself. Then go to building directory, `sdk_install.sh` or `sdk_install.bat`.
-    * OSX is a little different because the shared library id must be modified but `sdk_install.sh` just simply copy files. you have to run `QtAV/tools/sdk_osx.sh` . Assume your Qt is installed in `$HOME/Qt5.3`, then run `qtav_src_dir/sdk_osx.sh qtav_build_dir/lib_mac_x86_64/QtAV*.framework ~/Qt5.3/5.3/clang_64/lib`
+    * OSX is a little different because the shared library id must be modified but `sdk_install.sh` just simply copy files. you have to run `QtAV/tools/sdk_osx.sh` .
 
+      Assume your Qt is installed in `$HOME/Qt5.7`, then run
+      ```
+      QtAV/tools/sdk_osx.sh  QtAV_buildDir/lib_mac_x86_64_llvm/QtAV*.framework  ~/Qt5.7/5.7/clang_64/lib`
+      ```
 - qmake Project
 
   To use QtAV, just add the following line in your Qt4 project
