@@ -10,6 +10,7 @@ For QtAV version >= 1.3.4, QtAV can be installed as Qt5 modules easily. Integrat
       ```
       QtAV/tools/sdk_osx.sh  QtAV_buildDir/lib_mac_x86_64_llvm/QtAV*.framework  ~/Qt5.7/5.7/clang_64/lib`
       ```
+      But on OS X, notice that you still need to run `QtAV_buildDir/sdk_install.sh` if you need to use QtAV's QML modules. (`QtAV/tools/sdk_osx.sh` will **NOT** install QML module)
 - qmake Project
 
   To use QtAV, just add the following line in your Qt4 project
