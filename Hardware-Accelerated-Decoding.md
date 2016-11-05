@@ -100,3 +100,6 @@ Copy mode for GPU decoders was introduced since 1.5.0. Copy mode can be `ZeroCop
  * [x] iOS Copy/0-Copy
 - [ ] VDPAU
 - [ ] OMX
+- RPI
+ * [x] MMAL
+ * [ ] MMAL + EGL (brcm extensions)
