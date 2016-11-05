@@ -51,6 +51,8 @@ Choose one of the following methods.
 
 It's the simplest and best way. Qt include and lib dir are always searched in QtAV. It should work for all platforms, including android, iOS, WinRT and meego etc.
 
+Take Windows for example, Qt is installed in `C:\Qt\5.7\msvc2015_64\` . Goto that dir and put ffmpeg headers to `include\`, libs to `lib\`
+
 #### (NOT Recommended)Use Environment Vars
 
 - VC: `INCLUDE` and `LIB`
