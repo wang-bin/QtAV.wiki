@@ -115,11 +115,11 @@ _WARNING_: If you are in windows mingw with sh.exe environment, you may need run
 
 I don't put any vs project file in QtAV, because it's easy to create by qmake.  
 
-Open cmd
+Open a correct VS Prompt, for example, to build UWP for mobile, open VS2015 prompt for arm. Then run command there
 
-    qmake -r -tp vc QtAV.pro
+    %QTDIR%\bin\qmake -r -tp vc QtAV.pro
 
-Then sln and vcxproj(vcproj) files will be created. Run `msbuild /m` to build the projects. You can also open QtAV.sln in your Visual Studio to Compile it. 
+Where QTDIR is the corresponding Qt version directory, for example `D:\Qt\5.7\winphone_arm` for windows phone 8.1. Then sln and vcxproj(vcproj) files will be created. Run `msbuild /m` to build the projects (`/m` option will break the build since qt5.7, just remove it). You can also open QtAV.sln in your Visual Studio to Compile it. 
 
 Another solution is using Qt vs plugin. It will help you to load qmake projects(not tested).
 
