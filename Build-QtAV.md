@@ -54,6 +54,13 @@ It's the simplest and best way. Qt include and lib dir are always searched in Qt
 
 Take Windows for example, Qt is installed in `C:\Qt\5.7\msvc2015_64\` . Goto that dir and put ffmpeg headers to `include\`, libs to `lib\`
 
+#### (Recommended) Edit .qmake.conf
+
+Extract ffmpeg to QtAV source dir. add 2 lines in .qmake.conf
+
+    INCLUDEPATH += $$PWD/ffmpeg/include
+    LIBS += -L$$PWD/ffmpeg/lib
+
 #### (NOT Recommended)Use Environment Vars
 
 - VC: `INCLUDE` and `LIB`
