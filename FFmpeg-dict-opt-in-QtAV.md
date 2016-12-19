@@ -17,6 +17,7 @@ and
 
     QVariantHash avfmt_opt;
     avfmt_opt["probesize"] = 4096;
+    avfmt_opt["user_agent"] = "xxx";
     QVariantHash opt;
     opt["avformat"] = avfmt_opt;
     player->setOptionsForFormat(opt);
