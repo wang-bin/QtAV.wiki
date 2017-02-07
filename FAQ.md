@@ -19,3 +19,10 @@ connect(m_player, SIGNAL(seekFinished(qint64)), this, SLOT(pauseOnSeek()));
         m_player->pause(true);
         disconnect(m_player, SIGNAL(seekFinished(qint64)), this, SLOT(pauseOnSeek()));
     }
+
+
+### new VideoOutput() does not work
+
+Since 1.11.0, QtAVWidgets is loaded dynamically in `VideoOutput` constroctor. All QWidget based renderers are registered when QtAVWidgets module is loaded. On windows, it should work without problem. On linux, you may have to add `LD_LIBRARY_PATH` including libQtAVWidgets1.so. For static build, you have to use `QtAV::Widgets::registerRenderers()` manually to ensure QtAVWidgets code is compiled in to your app.
+
+The simplest solution for all is call `QtAV::Widgets::registerRenderers()` before `new VideoOutput()`
