@@ -12,6 +12,7 @@
 
 see https://github.com/wang-bin/QtAV/issues/637
 
+```
     m_player->setStartPosition(1);
 connect(m_player, SIGNAL(seekFinished(qint64)), this, SLOT(pauseOnSeek()));
     ...
@@ -19,7 +20,7 @@ connect(m_player, SIGNAL(seekFinished(qint64)), this, SLOT(pauseOnSeek()));
         m_player->pause(true);
         disconnect(m_player, SIGNAL(seekFinished(qint64)), this, SLOT(pauseOnSeek()));
     }
-
+```
 
 ### new VideoOutput() does not work
 
@@ -33,7 +34,7 @@ The simplest solution for all is call `QtAV::Widgets::registerRenderers()` befor
 1. use AVPlayer.videoCapture()->capture()
 2. use VideoFilter installed to AVPlayer
 
-
+```
     class CaptureFilter : public VideoFilter
     {
     ...
@@ -46,4 +47,8 @@ The simplest solution for all is call `QtAV::Widgets::registerRenderers()` befor
             Q_EMIT captured(frame->toImage());
         }
     };
-
+    ...
+    CaptureFilter *f = new CaptureFilter();
+    player->installFilter(f);
+    ...
+```
