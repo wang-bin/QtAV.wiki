@@ -54,7 +54,7 @@ It's the simplest and best way. Qt include and lib dir are always searched in Qt
 
 Take Windows for example, Qt is installed in `C:\Qt\5.7\msvc2015_64\` . Goto that dir and put ffmpeg headers to `include\`, libs to `lib\`
 
-#### (Recommended) Edit .qmake.conf
+#### (Recommended) Edit .qmake.conf (if use qmake)
 
 Extract ffmpeg to QtAV source dir. add 2 lines in .qmake.conf
 
@@ -117,6 +117,16 @@ _WARNING_: If you are in windows mingw with sh.exe environment, you may need run
 
 
 --------------------------------
+
+#### CMake Build
+
+QtAV 1.12 supports cmake. cmake + ninja can reduce build time. You have to set QTDIR to the installed qt path, otherwise cmake will find Qt5 in system default dirs. 
+
+    ```
+    cmake -GNinja -DCMAKE_BUILD_TYPE=RelWithDebInfo -DQTDIR=C:\Qt\5.8\msvc2015 qtav_src_dir
+    ninja
+    ninja install
+    ```
 
 #### Visual Studio/MSBuild
 
