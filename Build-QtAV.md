@@ -122,11 +122,10 @@ _WARNING_: If you are in windows mingw with sh.exe environment, you may need run
 
 QtAV 1.12 supports cmake. cmake + ninja can reduce build time. You have to set QTDIR to the installed qt path, otherwise cmake will find Qt5 in system default dirs. 
 
-    ```
     cmake -GNinja -DCMAKE_BUILD_TYPE=RelWithDebInfo -DQTDIR=C:\Qt\5.8\msvc2015 qtav_src_dir
     ninja
     ninja install
-    ```
+
 
 #### Visual Studio/MSBuild
 
