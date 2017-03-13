@@ -36,6 +36,10 @@ Run in OpenGL ES2 mode (ANGLE) to enable 0-copy. DXVA 0-copy in OpenGL desktop m
 
 ### Code
 
+Use `AVPlayer.setVideoDecoderPriority(...)` to set hw decoders. For example `player->setVideoDecoderPriority(QStringList() << "CUDA" << "D3D11" << "DXVA" << "VAAPI" << "VideoToolbox" << "FFmpeg")` will try to use hardware decoder, then fallback to ffmpeg software decoder if no hardware decoder is supported for the video.
+
+Each decoder has it's own options which can be changed by `AVPlayer.setOptionsForVideoCodec(...)`. The default is good enough. The following is how to change decoder options
+
 CUDA:
 
     QVariantHash cuda_opt;
