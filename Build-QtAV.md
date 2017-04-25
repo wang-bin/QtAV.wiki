@@ -90,6 +90,7 @@ Extract ffmpeg to QtAV source dir. add 2 lines in .qmake.conf
   ```
   export CPATH=/usr/local/Cellar/ffmpeg/[VERSION]/include:$CPATH
   export LIBRARY_PATH=/usr/local/Cellar/ffmpeg/[VERSION]/lib:$LIBRARY_PATH
+  export DYLD_LIBRARY_PATH=/usr/local/Cellar/ffmpeg/[VERSION]/lib:$DYLD_LIBRARY_PATH
   ~/Qt/5.7/clang_64/bin/qmake [QtAV Repo Directory]/QtAV.pro
   ```
 
