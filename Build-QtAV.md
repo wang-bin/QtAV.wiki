@@ -10,7 +10,7 @@ Shadow build is recommended (required for mac build).
 
   ```
   git clone https://github.com/wang-bin/QtAV.git
-  git submodule update --init
+  cd QtAV && git submodule update --init
   ```
 
 - FFmpeg>=1.0/Libav>=9.0. The latest release is recommended.
