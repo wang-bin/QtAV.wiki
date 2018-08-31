@@ -78,6 +78,7 @@ Extract ffmpeg to QtAV source dir. add 2 lines in .qmake.conf
 
       export CPATH=ffmpeg_path/include:openal_path/include:$CPATH
       export LIBRARY_PATH=ffmpeg_path/lib:openal_path/lib:$LIBRARY_PATH
+      export LD_LIBRARY_PATH=ffmpeg_path/lib:openal_path/lib:$LIBRARY_PATH
 
   windows cmd.exe environment without UNIX Shell command line
 
