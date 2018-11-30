@@ -13,6 +13,8 @@ His code is merged in QtAV 1.3.1
 Other resources:
 ================
 
+mali UMP + GLESv2 + CedarV fully accelerated(almost 0-copy): https://sourceforge.net/projects/mdk-sdk/files/mdk-sdk-sunxi.tar.xz/download
+
 https://github.com/willswang/vlc/blob/master/modules/codec/cedar.c
 
 https://github.com/willswang/libcedarx
