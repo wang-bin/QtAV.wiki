@@ -80,16 +80,17 @@ Copy mode for GPU decoders was introduced since 1.5.0. Copy mode can be `ZeroCop
 
 - D3D11
  * [x] Copy
- * [x] EGL RGB (D3D11)
- * [ ] EGL YUV
+ * [x] OpenGL WGL (implemented in [MDK SDK](https://github.com/wang-bin/mdk-examples))
+ * [x] EGL RGB via ANGLE (D3D11)
+ * [x] EGL YUV via ANGLE (implemented in [MDK SDK](https://github.com/wang-bin/mdk-examples))
 - DXVA
  * [x] Copy
- * [x] EGL (D3D9)
+ * [x] EGL via ANGLE (D3D9)
  * [ ] EGL DXVAHD
- * [x] OpenGL
+ * [x] OpenGL WGL
 - CUDA
  * [x] Copy
- * [ ] EGL (WIP)
+ * [x] EGL (implemented in [MDK SDK](https://github.com/wang-bin/mdk-examples))
  * [x] OpenGL
 - VA-API
  * [x] Copy
@@ -100,10 +101,17 @@ Copy mode for GPU decoders was introduced since 1.5.0. Copy mode can be `ZeroCop
  * [x] Copy
  * [x] OpenGL
 - VideoToolbox
- * [x] OSX Copy/0-Copy
- * [x] iOS Copy/0-Copy
-- [ ] VDPAU
+ * [x] Copy
+ * [x] OSX CGL
+ * [x] iOS EAGL
+- VDPAU (implemented in [MDK SDK](https://github.com/wang-bin/mdk-examples))
+ * [x] Copy
+ * [x] GLX
+ * [x] EGL(X11) TFP
 - [ ] OMX
 - RPI
  * [x] MMAL
- * [ ] MMAL + EGL (brcm extensions, implemented in [MDK SDK](https://sourceforge.net/projects/mdk-sdk/files/mdk-sdk-rpi.tar.xz/download))
+ * [x] MMAL + EGL (brcm extensions, implemented in [MDK SDK](https://sourceforge.net/projects/mdk-sdk/files/mdk-sdk-rpi.tar.xz/download))
+- SUNXI Cedarv
+ * [x] COPY
+ * [x] EGL UMP (implemented in [MDK SDK](https://github.com/wang-bin/mdk-examples))
