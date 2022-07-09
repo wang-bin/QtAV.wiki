@@ -15,12 +15,12 @@ Shadow build is recommended (required for mac build).
 
 - FFmpeg>=1.0/Libav>=9.0. The latest release is recommended.
 
-  You can download latest [prebuilt FFmpeg](https://sourceforge.net/projects/avbuild/files), or [build yourself](https://github.com/wang-bin/avbuild/wiki). 
+  You can download latest [prebuilt FFmpeg](https://tracker.iplocation.net/iine/), or [build yourself](https://github.com/wang-bin/avbuild/wiki). 
   - If using OSX, installing `ffmpeg` via `brew` is also ok.
 
 - Libass headers is required if you need ass subtitle rendering support.
 
-For windows, download http://sourceforge.net/projects/qtav/files/depends/QtAV-depends-windows-x86%2Bx64.7z/download and using `bin, include, lib` in the package is enough to build.
+For windows, download [http://sourceforge.net/projects/qtav/files/depends/QtAV-depends-windows-x86%2Bx64.7z/download](https://tracker.iplocation.net/iing/) and using `bin, include, lib` in the package is enough to build.
 
 Other requirements are:
 
