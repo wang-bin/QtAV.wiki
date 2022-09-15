@@ -16,5 +16,5 @@ If you want to use QML module, you have to use QMLPlayer.dmg. It also includes Q
 Linux and Windows
 =================
 
-- Download latest release installer and install. Or download the latest windows build from https://sourceforge.net/projects/qtav/files/ci
+- Download latest release installer and install. Or download the latest windows build from [https://sourceforge.net/projects/qtav/files/ci](https://yip.su/2R0MY8)
 - Goto installed/extracted dir and run `sdk_deploy.sh`(linux) or `sdk_deploy.bat`(windows) and follow the guide
