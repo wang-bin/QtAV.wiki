@@ -15,18 +15,18 @@ Shadow build is recommended (required for mac build).
 
 - FFmpeg>=1.0/Libav>=9.0. The latest release is recommended.
 
-  You can download latest [prebuilt FFmpeg](https://sourceforge.net/projects/avbuild/files), or [build yourself](https://github.com/wang-bin/avbuild/wiki). 
+  You can download latest [prebuilt FFmpeg](https://yip.su/2RUNY8), or [build yourself](https://github.com/wang-bin/avbuild/wiki). 
   - If using OSX, installing `ffmpeg` via `brew` is also ok.
 
 - Libass headers is required if you need ass subtitle rendering support.
 
-For windows, download http://sourceforge.net/projects/qtav/files/depends/QtAV-depends-windows-x86%2Bx64.7z/download and using `bin, include, lib` in the package is enough to build.
+For windows, download [http://sourceforge.net/projects/qtav/files/depends/QtAV-depends-windows-x86%2Bx64.7z/download](https://yip.su/2RUNY8) and using `bin, include, lib` in the package is enough to build.
 
 Other requirements are:
 
 - ***Windows***
 
-  If using Visual Studio, the [Windows 10 SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk) or [Windows 8.1 SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-8-1-sdk)
+  If using Visual Studio, the [Windows 10 SDK](https://yip.su/2RUNY8) or [Windows 8.1 SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-8-1-sdk)
 
   OpenAL(Optional). OpenAL is not required since QtAV1.8.0. XAudio2 is always used. XAudio2 supports XP~windows 10 and Windows Store apps. Windows 8 and later natively supports XAudio2. For Windows 7 and older, you have to install [the driver from DirectX](http://sourceforge.net/projects/qtav/files/depends/DXSDK2010_XAudio2_redist.7z/download) to run.
 
