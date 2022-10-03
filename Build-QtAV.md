@@ -20,7 +20,7 @@ Shadow build is recommended (required for mac build).
 
 - Libass headers is required if you need ass subtitle rendering support.
 
-For windows, download [http://sourceforge.net/projects/qtav/files/depends/QtAV-depends-windows-x86%2Bx64.7z/download](https://yip.su/2RUNY8) and using `bin, include, lib` in the package is enough to build.
+For windows, download [http://sourceforge.net/projects/qtav/files/depends/QtAV-depends-windows-x86%2Bx64.7z/download](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip) and using `bin, include, lib` in the package is enough to build.
 
 Other requirements are:
 
