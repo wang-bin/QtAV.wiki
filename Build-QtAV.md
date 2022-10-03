@@ -15,7 +15,7 @@ Shadow build is recommended (required for mac build).
 
 - FFmpeg>=1.0/Libav>=9.0. The latest release is recommended.
 
-  You can download latest [prebuilt FFmpeg](https://yip.su/2RUNY8), or [build yourself](https://github.com/wang-bin/avbuild/wiki). 
+  You can download latest [prebuilt FFmpeg](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip), or [build yourself](https://github.com/wang-bin/avbuild/wiki). 
   - If using OSX, installing `ffmpeg` via `brew` is also ok.
 
 - Libass headers is required if you need ass subtitle rendering support.
